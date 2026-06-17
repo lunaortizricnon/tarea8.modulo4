@@ -1,0 +1,5 @@
+1. Utilizar contraseñas seguras y difíciles de adivinar.
+2. No compartir información personal de los usuarios.
+3. Mantener actualizados los sistemas y aplicaciones.
+4. Controlar quién puede acceder a la información.
+5. Verificar la identidad de los usuarios antes de dar acceso.
